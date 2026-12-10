@@ -63,7 +63,7 @@ jobs:
 
       - name: Install oc-mirror
         run: |
-          wget --no-verbose https://mirror.openshift.com/pub/openshift-v4/x86_64/clients/ocp/latest/oc-mirror.rhel9.tar.gz
+          wget --no-verbose https://mirror.openshift.com/pub/openshift-v4/x86_64/clients/ocp/4.22.0/oc-mirror.rhel9.tar.gz
           tar -xzvf oc-mirror.rhel9.tar.gz
           chmod +x oc-mirror
 
